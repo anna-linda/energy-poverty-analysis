@@ -26,11 +26,6 @@ The analysis includes:
 ├── requirements.txt
 └── README.md
 
-## License
-
-The code in this repository is licensed under the MIT License.  
-See the `LICENSE` file for details.
-
 ## Data Sources
 
 This repository does **not** include any data files.
